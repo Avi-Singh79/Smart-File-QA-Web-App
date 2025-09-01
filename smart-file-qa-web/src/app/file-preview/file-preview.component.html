@@ -1,0 +1,12 @@
+<div *ngIf="file">
+  <p>{{ file.fileName }}</p>
+
+  <img *ngIf="file.contentType?.startsWith('image/')" [src]="file.storageUrl" style="max-width:300px;" />
+  
+  <video *ngIf="file.contentType?.startsWith('video/')" [src]="file.storageUrl" controls style="max-width:300px;"></video>
+  
+  <a *ngIf="file.contentType?.includes('pdf') || file.contentType?.includes('msword')" 
+     [href]="file.storageUrl" target="_blank">
+    View Document
+  </a>
+</div>

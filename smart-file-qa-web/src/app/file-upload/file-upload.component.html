@@ -1,0 +1,25 @@
+<div class="upload-container">
+  <h2>File Upload</h2>
+  <input type="file" (change)="onFileSelected($event)" />
+  <input type="email" placeholder="Enter your email" [(ngModel)]="email" />
+  <button (click)="uploadFile()">Upload</button>
+
+  <div *ngIf="uploadedFile" style="margin-top: 20px;">
+    <h3>Uploaded File Preview</h3>
+    <app-file-preview [file]="uploadedFile"></app-file-preview>
+  </div>
+
+  <textarea
+    [(ngModel)]="prompt"
+    placeholder="Enter your prompt..."
+    style="width: 100%; margin-top: 10px;"
+  ></textarea>
+  <button (click)="submitPrompt()" style="margin-top: 5px;">Submit Prompt</button>
+
+  <div *ngIf="answer" style="margin-top: 20px;">
+    <h3>AI Answer</h3>
+    <p>{{ answer }}</p>
+  </div>
+
+  <button (click)="exportReport()" style="margin-top: 10px;">Export</button>
+</div>

@@ -1,0 +1,12 @@
+/workspaces/Smart-File-QA-Web-App/src/Domain/bin/Debug/net8.0/Domain.deps.json
+/workspaces/Smart-File-QA-Web-App/src/Domain/bin/Debug/net8.0/Domain.dll
+/workspaces/Smart-File-QA-Web-App/src/Domain/bin/Debug/net8.0/Domain.pdb
+/workspaces/Smart-File-QA-Web-App/src/Domain/obj/Debug/net8.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Smart-File-QA-Web-App/src/Domain/obj/Debug/net8.0/Domain.AssemblyInfoInputs.cache
+/workspaces/Smart-File-QA-Web-App/src/Domain/obj/Debug/net8.0/Domain.AssemblyInfo.cs
+/workspaces/Smart-File-QA-Web-App/src/Domain/obj/Debug/net8.0/Domain.csproj.CoreCompileInputs.cache
+/workspaces/Smart-File-QA-Web-App/src/Domain/obj/Debug/net8.0/Domain.sourcelink.json
+/workspaces/Smart-File-QA-Web-App/src/Domain/obj/Debug/net8.0/Domain.dll
+/workspaces/Smart-File-QA-Web-App/src/Domain/obj/Debug/net8.0/refint/Domain.dll
+/workspaces/Smart-File-QA-Web-App/src/Domain/obj/Debug/net8.0/Domain.pdb
+/workspaces/Smart-File-QA-Web-App/src/Domain/obj/Debug/net8.0/ref/Domain.dll
