@@ -85,7 +85,7 @@ export class FileUploadComponent {
       return;
     }
 
-    this.http.post(`/api/${this.uploadedFile.id}/export`, {}, { responseType: 'blob' })
+    this.http.post(`/api/${this.uploadedFile.id}/export`, {id :this.uploadedFile.id}, { responseType: 'blob' })
       .subscribe({
         next: (blob) => {
           this.exportedFileName = this.uploadedFile?.fileName || 'report.pdf';
